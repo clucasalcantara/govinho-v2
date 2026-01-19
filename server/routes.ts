@@ -111,12 +111,12 @@ export async function registerRoutes(
                 messages: [
                   {
                     role: "system",
-                    content: "Summarize the following service search results for the user. Be helpful and guide them to click the links."
+                    content: "Summarize the following service search results for the user in Portuguese. Do NOT include any URLs or links in your text response. Just explain what the services are and mention that details are available in the cards below."
                   },
                   { role: "user", content: JSON.stringify(services) }
                 ]
               });
-              assistantContent = summaryRes.choices[0].message.content || "Here are the services I found:";
+              assistantContent = summaryRes.choices[0].message.content || "Encontrei estes serviços para você:";
             } else {
               assistantContent = `I couldn't find any specific services matching "${intentData.search_text}". Try rephrasing your search.`;
             }
