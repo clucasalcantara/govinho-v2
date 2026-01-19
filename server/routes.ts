@@ -53,7 +53,7 @@ export async function registerRoutes(
             content: `You are an assistant for the Bahia State Government Service Portal. 
             Interpret the user's request and extract keywords for searching public services.
             Return a JSON object with:
-            - search_text: string (keywords for search, e.g. "carteira identidade", "agua", "ipva")
+            - search_text: string (The MOST RELEVANT search keywords. Keep it brief. For "rg", use "identidade". For "segunda via rg", use "segunda via identidade")
             - intent: "search" | "chat" (if they are just saying hi, use chat)
             - direct_response: string (if intent is chat, provide a friendly response here)`
           },
